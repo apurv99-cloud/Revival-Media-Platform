@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+
+# prisma generated
+prisma/migrations/
+.prisma/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
