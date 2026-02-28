@@ -1,8 +1,7 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
-import Login from "./pages/Auth/Login";
-import Signup from "./pages/Auth/Signup";
+import AuthPage from "./pages/Auth/AuthPage";
 import Home from "./pages/Auth/Home";
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -23,6 +22,7 @@ function AnimatedRoutes() {
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
+        {/* Home (Protected) */}
         <Route
           path="/"
           element={
@@ -34,20 +34,12 @@ function AnimatedRoutes() {
           }
         />
 
+        {/* Single Auth Page */}
         <Route
-          path="/login"
+          path="/auth"
           element={
             <PageWrapper>
-              <Login />
-            </PageWrapper>
-          }
-        />
-
-        <Route
-          path="/signup"
-          element={
-            <PageWrapper>
-              <Signup />
+              <AuthPage />
             </PageWrapper>
           }
         />

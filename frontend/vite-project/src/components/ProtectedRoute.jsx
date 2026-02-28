@@ -6,7 +6,7 @@ const ProtectedRoute = ({ children }) => {
   const { userToken } = useContext(AuthContext);
 
   if (!userToken) {
-    return <Navigate to="/login" />;
+    return <Navigate to="/auth" replace />;
   }
 
   return children;
